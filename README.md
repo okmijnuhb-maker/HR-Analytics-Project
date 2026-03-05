@@ -4,7 +4,7 @@ A data analysis project to identify the root causes of employee attrition using 
 
 ---
 
-## 📂 Files
+##  Files
 
 | File | Description |
 |------|-------------|
@@ -15,12 +15,12 @@ A data analysis project to identify the root causes of employee attrition using 
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 SQL (MySQL) • Power BI • Excel • Word
 
 ---
 
-## 🔍 What I Did
+##  What I Did
 
 - Cleaned and standardized raw HR data — handled nulls, duplicates, and text inconsistencies
 - Created derived columns: `AgeGroup`, `IncomeBand`, `TenureBand`
@@ -31,7 +31,7 @@ SQL (MySQL) • Power BI • Excel • Word
 
 ---
 
-## 🗄️ SQL Work
+##  SQL Work
 
 | Concept | What I Did |
 |--------|------------|
@@ -46,7 +46,7 @@ SQL (MySQL) • Power BI • Excel • Word
 
 ---
 
-## 📊 Power BI Work
+##  Power BI Work
 
 | Concept | What I Did |
 |--------|------------|
@@ -60,7 +60,7 @@ SQL (MySQL) • Power BI • Excel • Word
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 
 - Out of **1,470 employees**, **237 left** — an overall attrition rate of **16.1%**
 - **Sales** had the highest attrition at **20.6%**, followed by HR at **19.0%** and R&D at **13.8%**
@@ -73,7 +73,7 @@ SQL (MySQL) • Power BI • Excel • Word
 
 ---
 
-## ✅ Recommendations
+##  Recommendations
 
 1. **Address overtime urgently** — 30.5% of overtime workers leave vs 10.4% without; redistribute workloads or increase headcount
 2. **Focus on Sales department** — 20.6% attrition is above company average; review incentive structure and target-setting
